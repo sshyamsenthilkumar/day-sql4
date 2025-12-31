@@ -1,0 +1,20 @@
+1. Write a select query to display student details whose mark is greater than 50 and belongs to CSE department.
+
+show databases;
+create database stud;
+use stud;
+create table studdetails1(Roll_No int primary key,Name Varchar(20),Tamil_Mark1 int,Englisg_Mark2 int,Maths_Mark3 int, Department varchar(20));
+insert into studdetails1 values (101,"shyam",85,98,78,"DME"),
+                               (102,"lachu",86,99,88,"CSE"),
+                               (103,"raman",75,95,98,"Physics"),
+                               (104,"akash",85,98,78,"CSE");
+select * from studdetails1;
+select * from studdetails1 where Tamil_Mark1>50 AND Department="CSE";
+
+2. Write a select query to display employee details whose salary with in the range of 20,000 to 40,000
+show databases;
+create database joins;
+use joins;
+create table employees2(emp_id INT AUTO_INCREMENT PRIMARY KEY, name varchar(20),dept_id int,salary int);
+insert into employees2  values (1,"shyam",1,20000),(2,"lachu",3,20000),(3,"raman",1,30000),(4,"Akash",3,25000),(5,"mani",4,12000);
+select * from employees2 where salary between 20000 and 400000;
